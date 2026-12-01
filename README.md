@@ -7,7 +7,7 @@ One new star every day. Study its data, decide whether a planet is hiding in it,
 [**Try the web version**](https://astro-pulse-ashen.vercel.app) · Android app: *add APK / Play Store link here*
 
 <p align="center">
-  <img src="docs/screenshots/banner.png" alt="AstroPulse screens: daily hunt, wobble puzzle, sky map and a step-by-step lab" />
+  <img src="docs/screenshots/home.jpeg" alt="AstroPulse screens: daily hunt, wobble puzzle, sky map and a step-by-step lab" />
 </p>
 
 
