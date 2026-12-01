@@ -112,17 +112,4 @@ AstroPulse is an independent project. It is **not affiliated with or endorsed by
 - Testing on a real phone exposed layout and tap-target problems that a desktop browser never showed, and led to a much simpler home screen.
 - I built this with AI-assisted development. My part was the product decisions, the design, real-device testing and chasing down the real cause of each bug.
 
-## Roadmap
-
-- [ ] Public Play Store release
-- [ ] Short guided first puzzle for new users
-- [ ] More real-data candidates and a "NASA ruled on your call" notification
-- [ ] iOS build
-
-## License
-
-MIT. Add a `LICENSE` file with your name and year before publishing.
-
----
-
 Built by **Jagreet (Wimoron)**, B.Tech AI & CS, Pune. Feedback and ideas are welcome: open an issue or reach out on LinkedIn.
